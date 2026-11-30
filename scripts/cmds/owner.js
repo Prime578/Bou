@@ -18,17 +18,17 @@ module.exports = {
   onStart: async function ({ api, event }) {
     const ownerText = 
 `╭─ 👑 Oᴡɴᴇʀ Iɴғᴏ 👑 ─╮
-│ 👤 Nᴀᴍᴇ       : RORONOA JABED 
-│ 🧸 Nɪᴄᴋ       : JABED 
-│ 🎂 Aɢᴇ        : 18+
+│ 👤 Nᴀᴍᴇ       : Ry Samir 
+│ 🧸 Nɪᴄᴋ       : Samir 
+│ 🎂 Aɢᴇ        : 15+
 │ 💘 Rᴇʟᴀᴛɪᴏɴ : Sɪɴɢʟᴇ
 │ 🎓 Pʀᴏғᴇssɪᴏɴ : Sᴛᴜᴅᴇɴᴛ
-│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : Iɴᴛᴇʀ 2ɴᴅ Yᴇᴀʀ
-│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : Cox's Bazar 
+│ 📚 Eᴅᴜᴄᴀᴛɪᴏɴ : class 9
+│ 🏡 Lᴏᴄᴀᴛɪᴏɴ : Tangail 
 ├─ 🔗 Cᴏɴᴛᴀᴄᴛ ─╮
-│ 📘 Facebook  : "https://www.facebook.com/profile.php?id=61576355017916",
-│ 💬 Messenger: "https://m.me/61576355017916",
-│ 📞 WhatsApp  : wa.me/01840100926
+│ 📘 Facebook  : "https://www.facebook.com/share/1CE7fRt6d4/",
+│ 💬 Messenger: "https://m.me/61572367886521",
+│ 📞 WhatsApp  : wa.me/0161××××××××
 ╰────────────────╯`;
 
     // আপনার দেওয়া ছবির লিংক এখানে বসানো হয়েছে
